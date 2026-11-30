@@ -26,12 +26,12 @@
 |---|---|---|---|
 | **Playgroup ERP and School ERP** | Multi-tenant ERP: attendance, fees, notices, report cards, role-based apps on web and mobile | Node, Express, TypeScript, MongoDB, Expo | Private, demo on request |
 | **AuraSchool OS** | School platform: web portal, shared API, mobile app, row-level tenant security | Next.js 15, NestJS, Prisma, Expo, Turborepo | Private |
-| **Ceased** | E-commerce: cart, checkout, Razorpay, SMS auth, admin panel | React, Node, MongoDB, Razorpay | Private |
+| **Ceased** | E-commerce: cart, checkout, Razorpay, OTP verification, admin panel | React, Node, MongoDB, Razorpay | Private |
 | **QuickShow** | Movie booking with seat selection and payments | React, Node, MongoDB, Clerk, Stripe, Inngest | [Live](https://quickshow-sigma.vercel.app/) · [Code](https://github.com/Reallyishan009/QuickShow) |
 | **PingUp** | Social platform: profiles, posts, messaging | React, Redux Toolkit, Node, MongoDB, Clerk, ImageKit | [Live](https://pingup-frontend-five.vercel.app) · [Code](https://github.com/Reallyishan009/PingUp-SocialMediaApp) |
 | **Book Finder** | Academic book search with autocomplete and recommendations | React, Vite, Node, Open Library API | [Live](https://book-finder-omega-ten.vercel.app/) · [Code](https://github.com/Reallyishan009/Book-Finder) |
 | **Neighbourhood Share** | Lend and borrow items in a community | React, Vite, Tailwind, Express | [Live](https://neighbourhood-frontend-theta.vercel.app) · [Code](https://github.com/Reallyishan009/Neighbourhood-share) |
-| **Store Rating Platform** | Role-based ratings, tested REST API | React, Express, MySQL, Sequelize, Jest | [Code](https://github.com/Reallyishan009/Store-Rating-Platform-App) |
+| **Store Rating Platform** | Role-based ratings, REST API with Joi validation | React, Express, MySQL, Sequelize, Jest | [Code](https://github.com/Reallyishan009/Store-Rating-Platform-App) |
 
 ## Toolkit
 
